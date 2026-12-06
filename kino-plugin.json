@@ -1,12 +1,14 @@
 {
   "id": "susejing-themes",
   "name": "Susejing Themes",
-  "version": "1.3.0",
+  "version": "1.3.1",
   "apiVersion": 20,
   "entry": "plugin.js",
   "description": "Temas de marca Susejing, guía paso a paso para Tu tema y acceso a Gallery. Sin puente de protocolo.",
   "descriptionEn": "Susejing brand themes, step-by-step Your theme guide and Gallery access. No protocol bridge.",
-  "hosts": [],
+  "hosts": [
+    "raw.githubusercontent.com"
+  ],
   "capabilities": [
     "screen"
   ],
@@ -61,7 +63,7 @@
         "inputRadius": 12
       },
       "typography": {
-        "scale": 1.0
+        "scale": 1
       },
       "adjustable": {
         "colors.accent": {
@@ -163,7 +165,7 @@
         "inputRadius": 10
       },
       "typography": {
-        "scale": 1.0
+        "scale": 1
       },
       "adjustable": {
         "colors.accent": {
@@ -212,7 +214,7 @@
         "inputRadius": 12
       },
       "typography": {
-        "scale": 1.0
+        "scale": 1
       },
       "adjustable": {
         "colors.accent": {
